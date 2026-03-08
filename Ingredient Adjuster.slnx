@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ingredient Adjuster/Ingredient Adjuster.vcxproj" Id="17f7b7b0-1eaa-46bc-a099-91832fff03af" />
+</Solution>
